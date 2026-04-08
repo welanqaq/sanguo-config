@@ -1,0 +1,177 @@
+{
+  "version": "1.0",
+  "lastUpdate": "2026-04-09",
+  "skills": {
+    "弓腰姬": {
+      "type": "passive",
+      "description": "天生连击；偶数次普攻伤害+50%且无视防御",
+      "effect": "lianji_and_even_bonus"
+    },
+    "风驰电掣": {
+      "type": "passive",
+      "description": "每普攻速度+5，最多50点；每回合首次行动伤害+20%",
+      "effect": "speed_stack_and_first_damage"
+    },
+    "愈战愈勇": {
+      "type": "passive",
+      "description": "每造成兵刃伤害武力+16，最多160点",
+      "effect": "force_stack"
+    },
+    "横扫千军": {
+      "type": "passive",
+      "description": "主将速度全场最高时，下回合连击数+1，普攻附带分裂75%伤害",
+      "effect": "lianji_increase_and_split"
+    },
+    "乘胜追击": {
+      "type": "passive",
+      "description": "每4次完整普攻触发200%兵刃伤害，降低目标50%防御",
+      "effect": "trigger_damage_on_4_attacks"
+    },
+    "奋不顾身": {
+      "type": "command",
+      "description": "主将受到伤害时周泰承担50%",
+      "effect": "damage_share"
+    },
+    "国色流离": {
+      "type": "command",
+      "description": "守护友军，承担25%伤害，每回合治疗",
+      "effect": "guard_and_heal"
+    },
+    "骨": {
+      "type": "active",
+      "probability": 0.4,
+      "description": "施加易损印记，普攻伤害+50%，每多一次普攻+5%",
+      "effect": "apply_easy_hurt"
+    },
+    "乱世奸雄": {
+      "type": "command",
+      "description": "我军全体伤害+12%，自身受到伤害-20%",
+      "effect": "team_damage_up_and_self_damage_down"
+    },
+    "慑敌之志": {
+      "type": "passive",
+      "description": "主将受伤时副将武力智力+20，最多5次；55%概率获得嘲讽",
+      "effect": "stack_stats_and_taunt"
+    },
+    "鹰视狼顾": {
+      "type": "command",
+      "description": "前2回合叠法术吸血和暴击，第3回合起每回合240%谋略伤害×2",
+      "effect": "stack_and_periodic_damage"
+    },
+    "浴血奋战": {
+      "type": "passive",
+      "description": "受伤或造成谋略伤害时叠暴击、吸血、暴伤、防御、心性",
+      "effect": "stack_all_on_damage"
+    },
+    "运筹帷幄": {
+      "type": "command",
+      "description": "每回合智力+8，第3回合起每回合造成100%谋略伤害",
+      "effect": "intelligence_stack_and_periodic_damage"
+    },
+    "建安风骨": {
+      "type": "command",
+      "description": "每回合我军全体智力+10，魏国群体伤害50%概率虚弱敌军",
+      "effect": "team_intelligence_up_and_weak"
+    },
+    "神火计": {
+      "type": "command",
+      "probability": 0.8,
+      "description": "80%概率对敌军全体造成200%谋略伤害并施加灼烧",
+      "effect": "aoe_damage_and_burn"
+    },
+    "夺魂挟魄": {
+      "type": "active",
+      "probability": 0.45,
+      "description": "偷取敌军单体20点四维属性",
+      "effect": "steal_attributes"
+    },
+    "火烧连营": {
+      "type": "active",
+      "probability": 0.6,
+      "description": "115%谋略伤害并施加灼烧，已有灼烧则引爆207%并传递",
+      "effect": "burn_and_explode"
+    },
+    "白衣渡江": {
+      "type": "command",
+      "description": "前2回合吴国全体30%规避，每回合治疗最低吴国40%",
+      "effect": "dodge_and_heal"
+    },
+    "五雷轰顶": {
+      "type": "active",
+      "probability": 0.4,
+      "description": "准备1回合，对随机单体造成5次179%谋略伤害",
+      "effect": "multi_hit_damage"
+    },
+    "士别三日": {
+      "type": "command",
+      "description": "前4回合35%规避无法普攻，第4回合对全体造成160%谋略伤害",
+      "effect": "dodge_and_delayed_damage"
+    },
+    "兴风作浪": {
+      "type": "command",
+      "description": "开局对全体施加水攻2回合，每回合治疗最低友军35%",
+      "effect": "aoe_dot_and_heal"
+    },
+    "替身之术": {
+      "type": "command",
+      "description": "80%概率转移技能或普攻目标，被转移目标受伤+20%",
+      "effect": "redirect_attack"
+    },
+    "仁德载世": {
+      "type": "command",
+      "description": "每回合治疗兵力最低友军56%",
+      "effect": "heal_lowest_ally"
+    },
+    "威震华夏": {
+      "type": "active",
+      "probability": 0.35,
+      "description": "准备1回合，对全体造成126%兵刃伤害，35%概率缴械或计穷",
+      "effect": "aoe_damage_and_control"
+    },
+    "力拔山兮": {
+      "type": "active",
+      "probability": 0.35,
+      "description": "准备1回合，300%兵刃伤害，击杀目标获得连击",
+      "effect": "single_damage_and_lianji"
+    },
+    "燕人咆哮": {
+      "type": "passive",
+      "description": "第2、4、6、8回合对全体造成92%兵刃伤害，控制目标提升至126%",
+      "effect": "periodic_aoe_damage"
+    },
+    "瞋目横矛": {
+      "type": "active",
+      "probability": 0.4,
+      "description": "对全体造成100%兵刃伤害，30%概率缴械",
+      "effect": "aoe_damage_and_jixie"
+    },
+    "刚勇无前": {
+      "type": "passive",
+      "description": "兵力高于70%时兵刃伤害+20%，低于70%时受到兵刃伤害-20%",
+      "effect": "conditional_damage_buff"
+    },
+    "天下无双": {
+      "type": "active",
+      "probability": 0.35,
+      "description": "决斗敌军单体，互砍3次每次104%兵刃伤害",
+      "effect": "duel"
+    },
+    "当锋摧决": {
+      "type": "active",
+      "probability": 0.35,
+      "description": "普通攻击后造成80%谋略伤害，破坏被动和指挥战法1回合",
+      "effect": "dispel_passive_and_command"
+    },
+    "闭月羞花": {
+      "type": "active",
+      "probability": 0.55,
+      "description": "混乱敌军单体1回合，男性目标50%附加虚弱",
+      "effect": "confuse_and_weak"
+    },
+    "金丹秘术": {
+      "type": "command",
+      "description": "前2回合全体40%规避，第3回合起急救",
+      "effect": "dodge_and_emergency_heal"
+    }
+  }
+}

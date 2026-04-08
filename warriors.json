@@ -1,0 +1,168 @@
+{
+  "version": "1.0",
+  "lastUpdate": "2026-04-09",
+  "warriors": {
+    "孙尚香": {
+      "force": 211,
+      "intelligence": 132,
+      "defense": 163,
+      "spirit": 144,
+      "speed": 170,
+      "skills": ["弓腰姬", "风驰电掣", "愈战愈勇"],
+      "rarity": 5
+    },
+    "周泰": {
+      "force": 176,
+      "intelligence": 97,
+      "defense": 198,
+      "spirit": 129,
+      "speed": 116,
+      "skills": ["奋不顾身", "横扫千军"],
+      "rarity": 5
+    },
+    "大乔": {
+      "force": 67,
+      "intelligence": 191,
+      "defense": 115,
+      "spirit": 210,
+      "speed": 97,
+      "skills": ["国色流离", "骨", "乘胜追击"],
+      "rarity": 5
+    },
+    "曹操": {
+      "force": 161,
+      "intelligence": 191,
+      "defense": 231,
+      "spirit": 170,
+      "speed": 125,
+      "skills": ["乱世奸雄", "慑敌之志"],
+      "rarity": 5
+    },
+    "司马懿": {
+      "force": 72,
+      "intelligence": 253,
+      "defense": 191,
+      "spirit": 188,
+      "speed": 114,
+      "skills": ["鹰视狼顾", "浴血奋战", "运筹帷幄"],
+      "rarity": 5
+    },
+    "曹丕": {
+      "force": 134,
+      "intelligence": 183,
+      "defense": 154,
+      "spirit": 158,
+      "speed": 129,
+      "skills": ["建安风骨"],
+      "rarity": 5
+    },
+    "周瑜": {
+      "force": 95,
+      "intelligence": 224,
+      "defense": 179,
+      "spirit": 170,
+      "speed": 139,
+      "skills": ["神火计", "夺魂挟魄"],
+      "rarity": 5
+    },
+    "陆逊": {
+      "force": 116,
+      "intelligence": 221,
+      "defense": 182,
+      "spirit": 181,
+      "speed": 135,
+      "skills": ["火烧连营"],
+      "rarity": 5
+    },
+    "吕蒙": {
+      "force": 172,
+      "intelligence": 195,
+      "defense": 186,
+      "spirit": 195,
+      "speed": 138,
+      "skills": ["白衣渡江"],
+      "rarity": 5
+    },
+    "张角": {
+      "force": 95,
+      "intelligence": 198,
+      "defense": 166,
+      "spirit": 176,
+      "speed": 112,
+      "skills": ["五雷轰顶", "士别三日"],
+      "rarity": 5
+    },
+    "于吉": {
+      "force": 65,
+      "intelligence": 198,
+      "defense": 119,
+      "spirit": 173,
+      "speed": 114,
+      "skills": ["兴风作浪"],
+      "rarity": 5
+    },
+    "SP左慈": {
+      "force": 50,
+      "intelligence": 193,
+      "defense": 94,
+      "spirit": 252,
+      "speed": 124,
+      "skills": ["替身之术"],
+      "rarity": 5
+    },
+    "刘备": {
+      "force": 115,
+      "intelligence": 169,
+      "defense": 182,
+      "spirit": 168,
+      "speed": 116,
+      "skills": ["仁德载世"],
+      "rarity": 5
+    },
+    "关羽": {
+      "force": 228,
+      "intelligence": 143,
+      "defense": 192,
+      "spirit": 165,
+      "speed": 153,
+      "skills": ["威震华夏", "力拔山兮"],
+      "rarity": 5
+    },
+    "张飞": {
+      "force": 226,
+      "intelligence": 72,
+      "defense": 192,
+      "spirit": 97,
+      "speed": 135,
+      "skills": ["燕人咆哮", "瞋目横矛", "刚勇无前"],
+      "rarity": 5
+    },
+    "吕布": {
+      "force": 249,
+      "intelligence": 41,
+      "defense": 184,
+      "spirit": 73,
+      "speed": 149,
+      "skills": ["天下无双", "当锋摧决"],
+      "rarity": 5
+    },
+    "貂蝉": {
+      "force": 65,
+      "intelligence": 195,
+      "defense": 120,
+      "spirit": 185,
+      "speed": 145,
+      "skills": ["闭月羞花"],
+      "rarity": 5
+    },
+    "左慈": {
+      "force": 46,
+      "intelligence": 181,
+      "defense": 100,
+      "spirit": 245,
+      "speed": 123,
+      "skills": ["金丹秘术"],
+      "rarity": 5
+    }
+  }
+}

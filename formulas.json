@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "formulas": {
+    "globalDamageMultiplier": 1.3,
+    "defenseConstant": 800,
+    "healingMultiplier": 0.7,
+    "critDamageBase": 2.0,
+    "randomMin": 0.9,
+    "randomMax": 1.1
+  }
+}
